@@ -10,6 +10,11 @@ License:	GPL
 Group:		Development/C
 Source0:	http://www.gedanken.demon.co.uk/download-cxref/%name-%version.tgz
 URL:		https://www.gedanken.demon.co.uk/cxref/
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 Buildrequires:	flex bison
 Buildroot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
