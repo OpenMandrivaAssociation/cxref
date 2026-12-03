@@ -1,6 +1,6 @@
 %define	name	cxref
 %define	version	1.6c
-%define release	2
+%define release	3
 
 Summary:	C program cross-referencing & documentation tool
 Name:		%{name}
@@ -9,7 +9,7 @@ Release:	%{release}
 License:	GPL
 Group:		Development/C
 Source0:	http://www.gedanken.demon.co.uk/download-cxref/%name-%version.tgz
-URL:		https://www.gedanken.demon.co.uk/cxref/
+URL:		https://www.gedanken.org.uk/software/cxref/
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
